@@ -101,6 +101,11 @@ enables OS detection
 
 limits the scan to most likely probes
 
+**Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).**
+10.0.0.19 had 5 open
+**Why did we start this assignment with a ping scan first?**
+
+it started off with a ping scan first to get us familiar with the most basic command and then work our way up to more thorough scans
 
 
 
